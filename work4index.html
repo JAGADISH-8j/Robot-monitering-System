@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML List Styles</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            background-color: red;
+            border: 2px solid black;
+            border-radius: 30px;
+            padding: 20px;
+            width: 250px;
+            margin: 20px;
+        }
+
+        li {
+            background-color: black;
+            color: white;
+            padding: 15px;
+            margin: 15px;
+            border: 2px solid white;
+            border-radius: 30px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 align="center">HTML List Styles</h2>
+
+    <div class="container">
+
+        <!-- DISC LIST -->
+        <div class="box">
+            <ul style="list-style-type: disc;">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+                <li>REACTJS</li>
+                <li>ANGULAR</li>
+            </ul>
+        </div>
+
+        <!-- SQUARE LIST -->
+        <div class="box">
+            <ul style="list-style-type: square;">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+                <li>REACTJS</li>
+                <li>ANGULAR</li>
+            </ul>
+        </div>
+
+        <!-- CIRCLE LIST -->
+        <div class="box">
+            <ul style="list-style-type: circle;">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+                <li>REACTJS</li>
+                <li>ANGULAR</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>

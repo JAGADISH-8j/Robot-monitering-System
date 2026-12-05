@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 2px solid gray;
+            padding: 20px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 align="center">Product Details</h2>
+
+    <table id="products">
+
+        <tr>
+            <th>P_ID</th>
+            <th>P_NAME</th>
+            <th>P_COST</th>
+            <th>P_IMAGE</th>
+            <th>UPDATE</th>
+            <th>DELETE</th>
+        </tr>
+
+        <tr>
+            <td>111</td>
+            <td>P_ONE</td>
+            <td>10000</td>
+            <td>Flipkart</td>
+            <td><button onclick="update()">UPDATE</button></td>
+            <td><button onclick="del(this)">DELETE</button></td>
+        </tr>
+
+        <tr>
+            <td>222</td>
+            <td>P_TWO</td>
+            <td>20000</td>
+            <td>Amazon</td>
+            <td><button onclick="update()">UPDATE</button></td>
+            <td><button onclick="del(this)">DELETE</button></td>
+        </tr>
+
+        <tr>
+            <td>333</td>
+            <td>P_THREE</td>
+            <td>30000</td>
+            <td>Myntra</td>
+            <td><button onclick="update()">UPDATE</button></td>
+            <td><button onclick="del(this)">DELETE</button></td>
+        </tr>
+
+    </table>
+
+    <script>
+
+        function update() {
+            alert("Update Product");
+        }
+
+        function del(btn) {
+            btn.parentElement.parentElement.remove();
+        }
+
+    </script>
+
+</body>
+</html>
